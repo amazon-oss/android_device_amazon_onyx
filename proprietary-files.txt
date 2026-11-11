@@ -167,6 +167,16 @@ vendor/lib/vendor.mediatek.hardware.power@2.0.so
 vendor/lib64/libbluetooth_mtk.so|6b0981058919ef1df8c511c031bb67c9b9426ebb
 vendor/lib64/libbt-vendor.so|34db9333c3db2d3e50432a46f89257a4d79a192a
 
+# Dolby
+vendor/bin/hw/vendor.dolby.hardware.dms@1.0-service
+vendor/etc/dolby/dax-default.xml
+vendor/etc/init/vendor.dolby.hardware.dms@1.0-service.rc
+vendor/lib/libdapparamstorage.so
+vendor/lib/libdlbdsservice.so
+vendor/lib/soundfx/libswdap.so
+vendor/lib/vendor.dolby.hardware.dms@1.0-impl.so
+vendor/lib/vendor.dolby.hardware.dms@1.0.so
+
 # DRM
 vendor/lib/lib_uree_mtk_modular_drm.so
 vendor/lib/liboemcrypto.so
