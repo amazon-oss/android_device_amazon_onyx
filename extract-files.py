@@ -39,6 +39,8 @@ blob_fixups: blob_fixups_user_type = {
         .add_needed('liblog.so'),
     ('vendor/lib/libnvram.so', 'vendor/lib64/libnvram.so'): blob_fixup()
         .add_needed('libbase_shim.so'),
+    'vendor/lib/soundfx/libswdap.so': blob_fixup()
+        .add_needed('libswdap_shim.so'),
     'vendor/lib/vendor.dolby.hardware.dms@1.0.so': blob_fixup()
         .add_needed('libhidlbase_shim.so'),
 }  # fmt: skip
