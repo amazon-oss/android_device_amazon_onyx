@@ -47,6 +47,8 @@ blob_fixups: blob_fixups_user_type = {
         .binary_regex_replace(b'\x00ion_custom_ioctl\x00', b'\x00ion_compat_ioctl\x00'),
     'vendor/lib/libdlbdsservice.so': blob_fixup()
         .replace_needed('libstagefright_foundation.so', 'libstagefright_foundation-v28.so'),
+    'vendor/lib/libmtkcam_stdutils.so': blob_fixup()
+        .add_needed('libutils_shim.so'),
     ('vendor/lib/libnvram.so', 'vendor/lib64/libnvram.so'): blob_fixup()
         .add_needed('libbase_shim.so'),
     'vendor/lib/soundfx/libswdap.so': blob_fixup()
