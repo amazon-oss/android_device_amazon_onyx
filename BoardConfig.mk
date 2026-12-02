@@ -8,5 +8,12 @@ DEVICE_PATH := device/amazon/onyx
 # Inherit from the common tree
 include device/amazon/mt8168-common/BoardConfigCommon.mk
 
+# Partitions
+BOARD_BOOTIMAGE_PARTITION_SIZE := 33554432
+BOARD_CACHEIMAGE_PARTITION_SIZE := 524288000
+BOARD_RECOVERYIMAGE_PARTITION_SIZE := 41943040
+BOARD_SYSTEMIMAGE_PARTITION_SIZE := 3221225472
+BOARD_VENDORIMAGE_PARTITION_SIZE := 234881024
+
 # Inherit the proprietary files
 include vendor/amazon/onyx/BoardConfigVendor.mk
