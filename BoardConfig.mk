@@ -8,6 +8,11 @@ DEVICE_PATH := device/amazon/onyx
 # Inherit from the common tree
 include device/amazon/mt8168-common/BoardConfigCommon.mk
 
+# Boot Image
+BOARD_BOOT_HEADER_VERSION := 1
+
+BOARD_MKBOOTIMG_ARGS += --header_version $(BOARD_BOOT_HEADER_VERSION)
+
 # Partitions
 BOARD_BOOTIMAGE_PARTITION_SIZE := 33554432
 BOARD_CACHEIMAGE_PARTITION_SIZE := 524288000
