@@ -173,6 +173,7 @@ vendor/etc/dolby/dax-default.xml
 vendor/etc/init/vendor.dolby.hardware.dms@1.0-service.rc
 vendor/lib/libdapparamstorage.so
 vendor/lib/libdlbdsservice.so
+system/lib/vndk-28/libstagefright_foundation.so:vendor/lib/libstagefright_foundation-v28.so;FIX_SONAME
 vendor/lib/soundfx/libswdap.so
 vendor/lib/vendor.dolby.hardware.dms@1.0-impl.so
 vendor/lib/vendor.dolby.hardware.dms@1.0.so

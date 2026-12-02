@@ -37,6 +37,8 @@ blob_fixups: blob_fixups_user_type = {
     ('vendor/lib/libbessound_hd_mtk_vendor.so', 'vendor/lib/libcvsd_mtk.so', 'vendor/lib/libmsbc_mtk.so',
      'vendor/lib/libmtklimiter_vendor.so', 'vendor/lib/libmtkshifter_vendor.so'): blob_fixup()
         .add_needed('liblog.so'),
+    'vendor/lib/libdlbdsservice.so': blob_fixup()
+        .replace_needed('libstagefright_foundation.so', 'libstagefright_foundation-v28.so'),
     ('vendor/lib/libnvram.so', 'vendor/lib64/libnvram.so'): blob_fixup()
         .add_needed('libbase_shim.so'),
     'vendor/lib/soundfx/libswdap.so': blob_fixup()
